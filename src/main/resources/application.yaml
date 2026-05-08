@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: transaction-experiments
+  datasource:
+    url: jdbc:postgresql://localhost:5432/txlab
+    username: lab
+    password: lab
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
